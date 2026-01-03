@@ -1,0 +1,20 @@
+[
+  {
+    "id": "P001",
+    "name": "John Doe",
+    "gender": "Laki-laki",
+    "age": 45
+  },
+  {
+    "id": "P002",
+    "name": "Jane Smith",
+    "gender": "Perempuan",
+    "age": 38
+  },
+  {
+    "id": "P003",
+    "name": "Robert Johnson",
+    "gender": "Laki-laki",
+    "age": 52
+  }
+]

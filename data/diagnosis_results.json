@@ -1,0 +1,33 @@
+[
+  {
+    "patient_id": "P001",
+    "patient_name": "John Doe",
+    "diagnosis_date": "2026-01-03T16:44:32.283767",
+    "result": "positif",
+    "input_values": [
+      51,
+      1,
+      0,
+      0,
+      0,
+      1,
+      165,
+      68,
+      25.1,
+      19,
+      8,
+      0,
+      168,
+      143,
+      94,
+      32,
+      91,
+      14,
+      14,
+      86,
+      0
+    ],
+    "diagnosed_by": "admin",
+    "diagnosed_by_name": "Administrator"
+  }
+]
